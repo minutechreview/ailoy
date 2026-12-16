@@ -277,10 +277,7 @@ mod tests {
             .and_then(|v| v.as_str())
             .unwrap();
         assert_eq!(phase, "validation");
-        assert_eq!(
-            crate::console::read(&sandbox, PATH).await.unwrap(),
-            b"abc"
-        );
+        assert_eq!(crate::console::read(&sandbox, PATH).await.unwrap(), b"abc");
     }
 
     #[tokio::test]
